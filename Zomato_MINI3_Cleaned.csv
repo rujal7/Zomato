@@ -1,0 +1,149 @@
+restaurant_name,online_order,book_table,rating_raw,votes,cost_for_two,restaurant_type,rating,cost_category,rating_category
+Jalsa,Yes,Yes,4.1/5,775,800.0,Buffet,4.1,Premium,Excellent
+Spice Elephant,Yes,No,4.1/5,787,800.0,Buffet,4.1,Premium,Excellent
+San Churro Cafe,Yes,No,3.8/5,918,800.0,Buffet,3.8,Premium,Good
+Addhuri Udupi Bhojana,No,No,3.7/5,88,300.0,Buffet,3.7,Budget,Good
+Grand Village,No,No,3.8/5,166,600.0,Buffet,3.8,Moderate,Good
+Timepass Dinner,Yes,No,3.8/5,286,600.0,Buffet,3.8,Moderate,Good
+Rosewood International Hotel - Bar & Restaurant,No,No,3.6/5,8,800.0,Buffet,3.6,Premium,Good
+Onesta,Yes,Yes,4.6/5,2556,600.0,Cafes,4.6,Moderate,Excellent
+Penthouse Cafe,Yes,No,4.0/5,324,700.0,other,4.0,Premium,Good
+Smacznego,Yes,No,4.2/5,504,550.0,Cafes,4.2,Moderate,Excellent
+Village Café,Yes,No,4.1/5,402,500.0,Cafes,4.1,Moderate,Excellent
+Cafe Shuffle,Yes,Yes,4.2/5,150,600.0,Cafes,4.2,Moderate,Excellent
+The Coffee Shack,Yes,Yes,4.2/5,164,500.0,Cafes,4.2,Moderate,Excellent
+Caf-Eleven,No,No,4.0/5,424,450.0,Cafes,4.0,Moderate,Good
+San Churro Cafe,Yes,No,3.8/5,918,800.0,Cafes,3.8,Premium,Good
+Cafe Vivacity,Yes,No,3.8/5,90,650.0,Cafes,3.8,Premium,Good
+Catch-up-ino,Yes,No,3.9/5,133,800.0,Cafes,3.9,Premium,Good
+Kirthi's Biryani,Yes,No,3.8/5,144,700.0,Cafes,3.8,Premium,Good
+T3H Cafe,No,No,3.9/5,93,300.0,Cafes,3.9,Budget,Good
+360 Atoms Restaurant And Cafe,Yes,No,3.1/5,13,400.0,Cafes,3.1,Moderate,Average
+The Vintage Cafe,Yes,No,3.0/5,62,400.0,Cafes,3.0,Moderate,Average
+Woodee Pizza,Yes,No,3.7/5,180,500.0,Cafes,3.7,Moderate,Good
+Cafe Coffee Day,No,No,3.6/5,28,900.0,Cafes,3.6,Premium,Good
+My Tea House,Yes,No,3.6/5,62,600.0,Cafes,3.6,Moderate,Good
+Hide Out Cafe,No,No,3.7/5,31,300.0,Cafes,3.7,Budget,Good
+CAFE NOVA,No,No,3.2/5,11,600.0,Cafes,3.2,Moderate,Average
+Coffee Tindi,Yes,No,3.8/5,75,200.0,Cafes,3.8,Budget,Good
+Sea Green Cafe,No,No,3.3/5,4,500.0,Cafes,3.3,Moderate,Average
+Cuppa,No,No,3.3/5,23,550.0,Cafes,3.3,Moderate,Average
+Srinathji's Cafe,No,No,3.8/5,148,550.0,Cafes,3.8,Moderate,Good
+Redberrys,Yes,No,4.0/5,219,600.0,Cafes,4.0,Moderate,Good
+Foodiction,Yes,No,2.8/5,506,500.0,other,2.8,Moderate,Average
+Sweet Truth,Yes,No,3.9/5,35,500.0,Dining,3.9,Moderate,Good
+Ovenstory Pizza,Yes,No,3.9/5,172,750.0,Dining,3.9,Premium,Good
+Faasos,Yes,No,4.2/5,415,500.0,other,4.2,Moderate,Excellent
+Behrouz Biryani,Yes,No,3.9/5,230,650.0,Dining,3.9,Premium,Good
+Fast And Fresh,Yes,No,2.8/5,91,400.0,Dining,2.8,Moderate,Average
+Szechuan Dragon,Yes,No,4.2/5,1647,600.0,Dining,4.2,Moderate,Excellent
+Empire Restaurant,Yes,No,4.4/5,4884,750.0,other,4.4,Premium,Excellent
+Maruthi Davangere Benne Dosa,Yes,No,4.0/5,17,150.0,Dining,4.0,Budget,Good
+Chaatimes,Yes,No,3.8/5,133,200.0,Dining,3.8,Budget,Good
+Havyaka Mess,No,No,3.9/5,28,300.0,Dining,3.9,Budget,Good
+McDonald's,Yes,No,3.9/5,286,500.0,Dining,3.9,Moderate,Good
+Domino's Pizza,Yes,No,3.9/5,540,800.0,Dining,3.9,Premium,Good
+Onesta,Yes,Yes,4.6/5,2556,600.0,other,4.6,Moderate,Excellent
+Hotboxit,No,No,3.8/5,36,400.0,Dining,3.8,Moderate,Good
+Kitchen Garden,Yes,No,3.6/5,244,300.0,Dining,3.6,Budget,Good
+Recipe,Yes,No,4.0/5,804,450.0,Dining,4.0,Moderate,Good
+Beijing Bites,Yes,No,3.7/5,679,850.0,Dining,3.7,Premium,Good
+Tasty Bytes,Yes,No,3.1/5,245,300.0,Dining,3.1,Budget,Average
+Petoo,No,No,3.7/5,21,450.0,Dining,3.7,Moderate,Good
+Shree Cool Point,Yes,No,4.1/5,28,150.0,Dining,4.1,Budget,Excellent
+Corner House Ice Cream,No,No,4.3/5,345,400.0,Dining,4.3,Moderate,Excellent
+Biryanis And More,Yes,No,4.0/5,618,750.0,Dining,4.0,Premium,Good
+Roving Feast,No,No,4.0/5,1047,450.0,Dining,4.0,Moderate,Good
+FreshMenu,Yes,No,3.9/5,627,450.0,Dining,3.9,Moderate,Good
+Banashankari Donne Biriyani,Yes,No,3.8/5,104,300.0,Dining,3.8,Budget,Good
+Wamama,Yes,Yes,4.2/5,354,800.0,other,4.2,Premium,Excellent
+Five Star Chicken,No,No,3.6/5,55,200.0,Dining,3.6,Budget,Good
+XO Belgian Waffle,Yes,No,3.7/5,17,400.0,Dining,3.7,Moderate,Good
+Peppy Peppers,No,No,4.2/5,244,800.0,other,4.2,Premium,Excellent
+Goa 0 Km,Yes,Yes,3.6/5,163,800.0,Dining,3.6,Premium,Good
+Chinese Kitchen,Yes,No,3.8/5,58,150.0,Dining,3.8,Budget,Good
+Jeet Restaurant,No,Yes,4.0/5,808,850.0,Dining,4.0,Premium,Good
+Cake of the Day,No,No,3.7/5,78,150.0,Dining,3.7,Budget,Good
+Kabab Magic,Yes,No,4.1/5,1720,400.0,Dining,4.1,Moderate,Excellent
+Namma Brahmin's Idli,Yes,No,3.6/5,34,100.0,Dining,3.6,Budget,Good
+Gustoes Beer House,No,No,4.1/5,868,700.0,Dining,4.1,Premium,Excellent
+Sugar Rush,No,No,3.8/5,39,300.0,Dining,3.8,Budget,Good
+Burger King,Yes,No,3.2/5,71,600.0,Dining,3.2,Moderate,Average
+The Good Bowl,Yes,No,3.6/5,6,500.0,Dining,3.6,Moderate,Good
+The Biryani Cafe,No,No,4.1/5,520,300.0,Dining,4.1,Budget,Excellent
+Spicy Tandoor,No,No,4.1/5,0,150.0,Dining,4.1,Budget,Excellent
+LSD Cafe,No,No,2.9/5,84,700.0,other,2.9,Premium,Average
+Rolls On Wheels,No,No,3.6/5,299,300.0,Dining,3.6,Budget,Good
+Om Sri Vinayaka Chats,No,No,3.6/5,0,500.0,Dining,3.6,Moderate,Good
+Sri Guru Kottureshwara Davangere Benne Dosa,Yes,No,4.1/5,558,150.0,Dining,4.1,Budget,Excellent
+Devanna Dum Biriyani Centre,Yes,No,3.6/5,28,300.0,Dining,3.6,Budget,Good
+Kolbeh,No,No,3.7/5,22,500.0,Dining,3.7,Moderate,Good
+Upahar Sagar,No,No,3.8/5,39,350.0,Dining,3.8,Moderate,Good
+Kadalu Sea Food Restaurant,Yes,No,3.8/5,153,500.0,Dining,3.8,Moderate,Good
+Frozen Bottle,Yes,No,4.2/5,146,400.0,Dining,4.2,Moderate,Excellent
+Parimala Sweets,No,No,3.5/5,14,200.0,Dining,3.5,Budget,Average
+Vaishali Deluxe,No,No,3.8/5,42,700.0,Dining,3.8,Premium,Good
+Chill Out,No,No,3.8/5,0,100.0,Dining,3.8,Budget,Good
+The Big O Bakes,No,No,4.0/5,66,300.0,Dining,4.0,Budget,Good
+Meghana Foods,Yes,No,4.4/5,4401,600.0,Dining,4.4,Moderate,Excellent
+Krishna Sagar,No,No,3.5/5,31,200.0,Dining,3.5,Budget,Average
+Dessert Rose,No,No,3.5/5,7,500.0,Dining,3.5,Moderate,Average
+Chickpet Donne Biryani House,No,No,3.7/5,21,250.0,Dining,3.7,Budget,Good
+Me And My Cake,No,No,3.7/5,0,500.0,Dining,3.7,Moderate,Good
+Sunsadm,No,No,3.7/5,0,400.0,Dining,3.7,Moderate,Good
+Annapooraneshwari Mess,No,No,3.7/5,0,200.0,Dining,3.7,Budget,Good
+Thanco's Natural Ice Creams,No,No,3.2/5,9,300.0,Dining,3.2,Budget,Average
+Nandhini Deluxe,No,No,2.6/5,283,600.0,Dining,2.6,Moderate,Average
+Vi Ra's Bar and Restaurant,No,No,3.3/5,62,800.0,Dining,3.3,Premium,Average
+Kaggis,No,No,3.8/5,64,250.0,Dining,3.8,Budget,Good
+Ayda Persian Kitchen,No,No,3.7/5,39,950.0,Dining,3.7,Luxury,Good
+Chatar Patar,No,No,3.7/5,65,300.0,Dining,3.7,Budget,Good
+Polar Bear,Yes,No,3.8/5,71,400.0,Dining,3.8,Moderate,Good
+Kidambi's Kitchen,No,No,3.5/5,52,300.0,Dining,3.5,Budget,Average
+Mane Thindi,No,No,3.7/5,130,200.0,Dining,3.7,Budget,Good
+Kotian Karavali Restaurant,No,No,3.5/5,10,300.0,Dining,3.5,Budget,Average
+Floured-Baked With Love,No,No,3.8 /5,45,400.0,Dining,3.8,Moderate,Good
+CAFE NOVA,No,No,3.2/5,11,600.0,Dining,3.2,Moderate,Average
+Cakes & Slices,No,No,3.5/5,13,300.0,Dining,3.5,Budget,Average
+Spice 9,No,No,3.4/5,8,300.0,Dining,3.4,Budget,Average
+Coffee Shopee,No,No,3.4/5,0,250.0,Dining,3.4,Budget,Average
+Naveen Kabab & Biriyani Mane,No,No,3.2/5,9,300.0,Dining,3.2,Budget,Average
+Katriguppe Donne Biryani,No,No,3.2/5,4,300.0,Dining,3.2,Budget,Average
+Hari Super Sandwich,No,No,3.2/5,0,200.0,Dining,3.2,Budget,Average
+Atithi Point Ande Ka Funda,No,No,3.1/5,29,150.0,Dining,3.1,Budget,Average
+Just Bake,No,No,3.4/5,8,400.0,Dining,3.4,Moderate,Average
+Dharwad Line Bazaar Mishra Pedha,No,No,3.4/5,0,150.0,Dining,3.4,Budget,Average
+Cake Bite,No,No,3.4/5,0,300.0,Dining,3.4,Budget,Average
+Aarush's Food Plaza,No,No,3.4/5,0,200.0,Dining,3.4,Budget,Average
+Wood Stove,No,No,3.4/5,0,150.0,Dining,3.4,Budget,Average
+Kulfi & More,No,No,3.4/5,0,150.0,Dining,3.4,Budget,Average
+Kannadigas Karavali,No,No,3.4/5,0,250.0,Dining,3.4,Budget,Average
+K27 - The Pub,No,No,3.1/5,30,900.0,Dining,3.1,Premium,Average
+Bengaluru Coffee House,Yes,No,4.1/5,201,300.0,Dining,4.1,Budget,Excellent
+New Mangalore Lunch Home,No,No,3.3/5,7,200.0,Dining,3.3,Budget,Average
+Coffee Bytes,No,No,3.1/5,6,100.0,Dining,3.1,Budget,Average
+Parjanya Chat Zone,No,No,3.3/5,17,200.0,Dining,3.3,Budget,Average
+Kwality Wall's Swirl's Happiness Station,No,No,2.9/5,25,200.0,Dining,2.9,Budget,Average
+Soms Kitchen & Bakes,No,No,2.9/5,0,400.0,Dining,2.9,Moderate,Average
+Banashankari Nati Style,No,No,2.9/5,0,350.0,Dining,2.9,Moderate,Average
+Ruchi Maayaka,No,No,3.3/5,8,100.0,Dining,3.3,Budget,Average
+Mohitesh Hut Roll,No,No,3.3/5,0,150.0,Dining,3.3,Budget,Average
+Sri Basaveshwar Jolada Rotti Oota,No,No,3.4/5,0,150.0,Dining,3.4,Budget,Average
+Roll Magic Fast Food,No,No,3.4/5,0,200.0,Dining,3.4,Budget,Average
+Foodlieious Multi Cuisine,No,No,3.4/5,0,100.0,Dining,3.4,Budget,Average
+Thanishka Nati And Karavali Style,No,No,3.1/5,0,400.0,Dining,3.1,Moderate,Average
+Swathi Cool Point,No,No,4.1/5,0,200.0,Dining,4.1,Budget,Excellent
+Kaumudis Juoice,No,No,3.3/5,0,150.0,Dining,3.3,Budget,Average
+Amma - Manae,No,No,3.1/5,0,400.0,Dining,3.1,Moderate,Average
+Sri Sai Tiffannies,No,No,3.3/5,0,150.0,Dining,3.3,Budget,Average
+Hotel Andhra Speices,No,No,2.9/5,0,250.0,Dining,2.9,Budget,Average
+Sri Murari Family Restaurant,No,No,2.9/5,0,250.0,Dining,2.9,Budget,Average
+Aramane Donne Biriyani,No,No,2.9/5,0,150.0,Dining,2.9,Budget,Average
+Darkolates,No,No,3.3/5,0,200.0,Dining,3.3,Budget,Average
+Swaada Healthy Kitchen,No,No,3.3/5,0,350.0,Dining,3.3,Moderate,Average
+Gawdaru Mane Beriyani,No,No,3.3/5,0,300.0,Dining,3.3,Budget,Average
+Melting Melodies,No,No,3.3/5,0,100.0,Dining,3.3,Budget,Average
+New Indraprasta,No,No,3.3/5,0,150.0,Dining,3.3,Budget,Average
+Anna Kuteera,Yes,No,4.0/5,771,450.0,Dining,4.0,Moderate,Good
+Darbar,No,No,3.0/5,98,800.0,Dining,3.0,Premium,Average
+Vijayalakshmi,Yes,No,3.9/5,47,200.0,Dining,3.9,Budget,Good
